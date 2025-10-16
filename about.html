@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Care Bridge</title>
+    <meta name="description" content="Learn about Care Bridge's mission to bring peace of mind to families abroad and comfort to elderly parents through compassionate, technology-enabled care.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1a1a1a',
+                        'secondary': '#f8f9fa',
+                        'accent': '#007AFF',
+                        'gray': {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-white text-gray-900 antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-xl border-b border-gray-100 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Care Bridge</a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-12">
+                        <a href="index.html" class="text-gray-600 hover:text-primary transition-colors duration-300">Home</a>
+                        <a href="about.html" class="text-primary font-medium">About</a>
+                        <a href="services.html" class="text-gray-600 hover:text-primary transition-colors duration-300">Services</a>
+                        <a href="pricing.html" class="text-gray-600 hover:text-primary transition-colors duration-300">Pricing</a>
+                        <a href="testimonials.html" class="text-gray-600 hover:text-primary transition-colors duration-300">Testimonials</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-primary transition-colors duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary text-white px-8 py-3 rounded-full hover:bg-gray-800 transition-all duration-300 font-medium">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-primary font-medium">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Services</a>
+                <a href="pricing.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Pricing</a>
+                <a href="testimonials.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Testimonials</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Contact</a>
+                <a href="contact.html" class="block px-3 py-2 bg-primary text-white rounded-lg mx-3 text-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 py-32 flex items-center relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-gradient-to-br from-gray-50 via-white to-gray-100"></div>
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img8.webp'); opacity: 0.75;"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-white/50 via-white/40 to-white/30"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-6xl lg:text-7xl font-light text-primary leading-tight mb-8">
+                    About
+                    <span class="font-semibold">Care Bridge</span>
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Bringing families together through compassionate, technology-enabled care for elderly loved ones.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img3.jpeg'); opacity: 0.25;"></div>
+            <div class="absolute inset-0 bg-white/70"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-12">
+                    <div class="space-y-8">
+                        <div class="flex items-center space-x-6">
+                            <div class="w-20 h-20 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-eye text-3xl text-gray-600"></i>
+                            </div>
+                            <h2 class="text-4xl font-light text-primary">Our Vision</h2>
+                        </div>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            To bring peace of mind to families abroad and comfort to elderly parents through compassionate, technology-enabled care that bridges the gap between distance and love.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-center space-x-6">
+                            <div class="w-20 h-20 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-bullseye text-3xl text-gray-600"></i>
+                            </div>
+                            <h2 class="text-4xl font-light text-primary">Our Mission</h2>
+                        </div>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            To make healthcare and caretaking accessible, reliable, and trustworthy for every family, ensuring that distance never compromises the quality of care our elderly loved ones receive.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-3xl shadow-2xl p-12 border border-gray-100 relative overflow-hidden">
+                    <!-- Subtle background pattern -->
+                    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-10" style="background-image: url('images/img1.jpeg');"></div>
+                    <div class="absolute inset-0 bg-white/80"></div>
+                    <div class="relative z-10">
+                        <div class="space-y-8">
+                            <div class="flex items-center space-x-6">
+                                <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                    <i class="fas fa-heart text-2xl text-gray-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-medium text-primary">Compassionate Care</h3>
+                                    <p class="text-gray-500">Treating every elderly person as family</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                    <i class="fas fa-shield-alt text-2xl text-gray-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-medium text-primary">Trusted Service</h3>
+                                    <p class="text-gray-500">Verified professionals you can rely on</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                    <i class="fas fa-mobile-alt text-2xl text-gray-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-medium text-primary">Technology Enabled</h3>
+                                    <p class="text-gray-500">Stay connected with real-time updates</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-32 bg-gray-50 relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img4.jpg'); opacity: 0.30;"></div>
+            <div class="absolute inset-0 bg-gray-50/60"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="bg-white rounded-3xl p-12 shadow-2xl border border-gray-100">
+                    <h2 class="text-4xl font-light text-primary mb-8">Our Story</h2>
+                    <div class="space-y-6 text-gray-600 leading-relaxed text-lg">
+                        <p>
+                            Care Bridge was born from a simple yet profound realization: distance should never compromise the quality of care our elderly parents receive. Founded by a team of healthcare professionals and technology experts who experienced the challenges of long-distance caregiving firsthand.
+                        </p>
+                        <p>
+                            Our journey began when our founder, Dr. Priya Menon, found herself thousands of miles away from her aging parents in Kerala while working in the United States. The constant worry about their health, the difficulty in finding reliable caregivers, and the fragmented nature of healthcare services led to the creation of Care Bridge.
+                        </p>
+                        <p>
+                            Today, we've built a comprehensive platform that connects verified healthcare professionals, compassionate caregivers, and concerned families, ensuring that distance becomes just a number rather than a barrier to quality care.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-center space-x-6 mb-6">
+                            <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-users text-2xl text-gray-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-medium text-primary">500+ Families Served</h3>
+                        </div>
+                        <p class="text-gray-600">Trusted by families across Kerala and abroad</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-center space-x-6 mb-6">
+                            <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-star text-2xl text-gray-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-medium text-primary">98% Satisfaction Rate</h3>
+                        </div>
+                        <p class="text-gray-600">Consistently high ratings from our clients</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-center space-x-6 mb-6">
+                            <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-clock text-2xl text-gray-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-medium text-primary">24/7 Support</h3>
+                        </div>
+                        <p class="text-gray-600">Round-the-clock care and assistance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img1.jpeg'); opacity: 0.15;"></div>
+            <div class="absolute inset-0 bg-white/85"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-light text-primary mb-6">Meet Our Founders</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Five passionate PGDM students who came together to bridge the gap between families and elderly care.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <div class="text-center group">
+                    <div class="w-32 h-32 bg-gray-100 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="images/Alwin.jpeg" alt="Alwin Columban Lopez" class="w-full h-full object-cover rounded-3xl">
+                    </div>
+                    <h3 class="text-xl font-medium text-primary mb-2">Alwin Columban Lopez</h3>
+                    <p class="text-gray-600 text-sm font-medium">Co-Founder</p>
+                    <p class="text-gray-500 text-sm mt-2">PGDM Student passionate about healthcare innovation and elderly care solutions.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-32 h-32 bg-gray-100 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="images/jojithGeorge.jpeg" alt="Jojith George" class="w-full h-full object-cover rounded-3xl">
+                    </div>
+                    <h3 class="text-xl font-medium text-primary mb-2">Jojith George</h3>
+                    <p class="text-gray-600 text-sm font-medium">Co-Founder</p>
+                    <p class="text-gray-500 text-sm mt-2">PGDM Student focused on technology integration in healthcare services.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-32 h-32 bg-gray-100 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="images/EricChacko.jpeg" alt="Eric Chacko" class="w-full h-full object-cover rounded-3xl">
+                    </div>
+                    <h3 class="text-xl font-medium text-primary mb-2">Eric Chacko</h3>
+                    <p class="text-gray-600 text-sm font-medium">Co-Founder</p>
+                    <p class="text-gray-500 text-sm mt-2">PGDM Student dedicated to improving elderly care accessibility and quality.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-32 h-32 bg-gray-100 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="images/NkSidharth.jpeg" alt="N. K Sidarth" class="w-full h-full object-cover rounded-3xl">
+                    </div>
+                    <h3 class="text-xl font-medium text-primary mb-2">N. K Sidarth</h3>
+                    <p class="text-gray-600 text-sm font-medium">Co-Founder</p>
+                    <p class="text-gray-500 text-sm mt-2">PGDM Student committed to creating meaningful connections in healthcare.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-32 h-32 bg-gray-100 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="images/SidarthHNair.jpeg" alt="Sidarth H Nair" class="w-full h-full object-cover rounded-3xl">
+                    </div>
+                    <h3 class="text-xl font-medium text-primary mb-2">Sidarth H Nair</h3>
+                    <p class="text-gray-600 text-sm font-medium">Co-Founder</p>
+                    <p class="text-gray-500 text-sm mt-2">PGDM Student focused on building sustainable healthcare solutions for families.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">Our Core Values</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    The principles that guide everything we do and every relationship we build.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-pink-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-heart text-3xl text-pink-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Compassion</h3>
+                    <p class="text-gray-600">We treat every elderly person as if they were our own family, with dignity, respect, and genuine care.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-shield-alt text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Trust</h3>
+                    <p class="text-gray-600">Every caregiver and healthcare professional is thoroughly vetted and verified to ensure the highest standards of care.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-lightbulb text-3xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Innovation</h3>
+                    <p class="text-gray-600">We leverage cutting-edge technology to make healthcare more accessible and monitoring more effective.</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-yellow-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-handshake text-3xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Transparency</h3>
+                    <p class="text-gray-600">We believe in open communication, clear pricing, and regular updates to keep families informed and involved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-4">Ready to Experience Care Bridge?</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                Join hundreds of families who trust us with their loved ones' care. Experience the peace of mind you deserve.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all transform hover:scale-105">
+                    Get Started Today
+                </a>
+                <a href="services.html" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-primary transition-all">
+                    View Our Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold">Care Bridge</h3>
+                    <p class="text-gray-400 leading-relaxed">Because Distance Shouldn't Mean Disconnection.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors duration-300">About</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition-colors duration-300">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Medical Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Caretaking</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Companionship</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Emergency Care</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope"></i>
+                            <span>care@carebridge.in</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 XXXXX XXXXX</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kerala, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">&copy; 2025 Care Bridge. All rights reserved.</p>
+                <div class="flex space-x-8 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/98');
+            } else {
+                nav.classList.remove('bg-white/98');
+            }
+        });
+    </script>
+</body>
+</html>

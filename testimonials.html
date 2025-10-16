@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - Care Bridge</title>
+    <meta name="description" content="Read what families say about Care Bridge. Real testimonials from satisfied customers who trust us with their elderly care needs.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1a1a1a',
+                        'secondary': '#f8f9fa',
+                        'accent': '#007AFF',
+                        'gray': {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-white text-gray-900 antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-200 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Care Bridge</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-primary transition-colors">Home</a>
+                        <a href="about.html" class="text-gray-600 hover:text-primary transition-colors">About</a>
+                        <a href="services.html" class="text-gray-600 hover:text-primary transition-colors">Services</a>
+                        <a href="pricing.html" class="text-gray-600 hover:text-primary transition-colors">Pricing</a>
+                        <a href="testimonials.html" class="text-primary font-medium">Testimonials</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-primary transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors">
+                        Get Started
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-600 hover:text-primary">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Services</a>
+                <a href="pricing.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Pricing</a>
+                <a href="testimonials.html" class="block px-3 py-2 text-primary font-medium">Testimonials</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Contact</a>
+                <a href="contact.html" class="block px-3 py-2 bg-primary text-white rounded-lg mx-3 text-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 py-32 flex items-center relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-gradient-to-br from-gray-50 via-white to-gray-100"></div>
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img4.jpg'); opacity: 0.70;"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-white/50 via-white/40 to-white/30"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-6xl lg:text-7xl font-light text-primary leading-tight mb-8">
+                    What Families
+                    <span class="font-semibold">Say</span>
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Real stories from families who trust us with their loved ones' care. Discover why families choose Care Bridge.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img5.jpg'); opacity: 0.20;"></div>
+            <div class="absolute inset-0 bg-white/85"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-primary mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "I live in Dubai and always worried about my mother's health. Care Bridge gave me peace of mind. The caregivers are professional, and I get regular updates about her health. I can finally focus on my work knowing she's in good hands."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Priya Nair</h4>
+                            <p class="text-gray-600">Dubai, UAE</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-secondary mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "My father feels less lonely and more cared for now. The caregivers are like family to him. They not only take care of his medical needs but also spend quality time with him. The companionship service has made a huge difference in his life."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Rajesh Kumar</h4>
+                            <p class="text-gray-600">Bangalore, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gradient-to-br from-purple-50 to-violet-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-purple-600 mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "Finally, a service that truly understands long-distance caregiving. The 24/7 support and regular health updates give me confidence that my parents are safe. The technology integration makes it easy to stay connected from anywhere in the world."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-purple-600 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Sarah Johnson</h4>
+                            <p class="text-gray-600">London, UK</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-gradient-to-br from-orange-50 to-amber-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-orange-500 mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "The medical services are top-notch. The doctors are knowledgeable and caring. My mother's diabetes is well-managed now, and the monthly health packages are very comprehensive. Highly recommended for anyone looking for quality healthcare."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-orange-500 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Dr. Anil Menon</h4>
+                            <p class="text-gray-600">Toronto, Canada</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="bg-gradient-to-br from-pink-50 to-rose-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-pink-500 mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "The pricing is transparent and reasonable. No hidden charges, and the service quality is excellent. The emergency response team is very efficient. I feel confident knowing that help is just a call away whenever needed."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-pink-500 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Meera Patel</h4>
+                            <p class="text-gray-600">New York, USA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-3xl p-8 hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <div class="mb-6">
+                        <i class="fas fa-quote-left text-3xl text-indigo-600 mb-4"></i>
+                        <p class="text-gray-700 text-lg leading-relaxed italic">
+                            "The staff is very professional and caring. They treat my father with dignity and respect. The regular updates and photos help me feel connected to his daily life. It's like having a trusted family member taking care of him."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 bg-indigo-600 rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-dark">Vikram Singh</h4>
+                            <p class="text-gray-600">Melbourne, Australia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Our Impact in Numbers</h2>
+                <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+                    Trusted by families across Kerala and abroad, delivering exceptional care every day.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-users text-3xl text-white"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-white mb-2">500+</div>
+                    <div class="text-blue-100">Happy Families</div>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-star text-3xl text-white"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-white mb-2">98%</div>
+                    <div class="text-blue-100">Satisfaction Rate</div>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-user-nurse text-3xl text-white"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-white mb-2">50+</div>
+                    <div class="text-blue-100">Verified Caregivers</div>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-clock text-3xl text-white"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-white mb-2">24/7</div>
+                    <div class="text-blue-100">Support Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-dark mb-4">Join Our Happy Families</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Experience the peace of mind that comes with professional elderly care. Let us help you provide the best care for your loved ones.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transition-all transform hover:scale-105">
+                    Get Started Today
+                </a>
+                <a href="services.html" class="border-2 border-primary text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-primary hover:text-white transition-all">
+                    View Our Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold">Care Bridge</h3>
+                    <p class="text-gray-400 leading-relaxed">Because Distance Shouldn't Mean Disconnection.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors duration-300">About</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition-colors duration-300">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Medical Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Caretaking</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Companionship</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Emergency Care</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope"></i>
+                            <span>care@carebridge.in</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 XXXXX XXXXX</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kerala, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">&copy; 2025 Care Bridge. All rights reserved.</p>
+                <div class="flex space-x-8 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/98');
+            } else {
+                nav.classList.remove('bg-white/98');
+            }
+        });
+    </script>
+</body>
+</html>

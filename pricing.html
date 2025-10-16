@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans - Care Bridge</title>
+    <meta name="description" content="Simple, transparent pricing for elderly care services. Choose from Basic, Standard, or Premium plans to suit your family's needs.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#1a1a1a',
+                        'secondary': '#f8f9fa',
+                        'accent': '#007AFF',
+                        'gray': {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-white text-gray-900 antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-200 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Care Bridge</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-primary transition-colors">Home</a>
+                        <a href="about.html" class="text-gray-600 hover:text-primary transition-colors">About</a>
+                        <a href="services.html" class="text-gray-600 hover:text-primary transition-colors">Services</a>
+                        <a href="pricing.html" class="text-primary font-medium">Pricing</a>
+                        <a href="testimonials.html" class="text-gray-600 hover:text-primary transition-colors">Testimonials</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-primary transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors">
+                        Get Started
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-600 hover:text-primary">About</a>
+                <a href="services.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Services</a>
+                <a href="pricing.html" class="block px-3 py-2 text-primary font-medium">Pricing</a>
+                <a href="testimonials.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Testimonials</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-600 hover:text-primary">Contact</a>
+                <a href="contact.html" class="block px-3 py-2 bg-primary text-white rounded-lg mx-3 text-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 py-32 flex items-center relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-gradient-to-br from-gray-50 via-white to-gray-100"></div>
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img5.jpg'); opacity: 0.65;"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-white/50 via-white/40 to-white/30"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-6xl lg:text-7xl font-light text-primary leading-tight mb-8">
+                    Simple, Transparent
+                    <span class="font-semibold">Pricing</span>
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed mb-8">
+                    Choose the plan that best fits your family's needs. No hidden fees, no surprises.
+                </p>
+                
+                <!-- Currency Toggle -->
+                <div class="flex justify-center mb-12">
+                    <div class="bg-gray-100 rounded-full p-1">
+                        <button id="inr-toggle" class="px-6 py-2 rounded-full font-semibold transition-all bg-primary text-white">
+                            INR
+                        </button>
+                        <button id="usd-toggle" class="px-6 py-2 rounded-full font-semibold transition-all text-gray-600 hover:text-primary">
+                            USD
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img1.jpeg'); opacity: 0.20;"></div>
+            <div class="absolute inset-0 bg-white/80"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Basic Plan -->
+                <div class="bg-white border-2 border-gray-200 rounded-3xl p-8 hover:shadow-xl transition-all duration-300">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-dark mb-4">Basic</h3>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold text-dark" id="basic-price">₹3,000</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                        <p class="text-gray-600">Perfect for routine health monitoring</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">4 Routine Checkups</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Basic Lab Tests</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Health Reports</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Family Updates</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Emergency Support</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="w-full bg-gray-100 text-gray-900 py-4 rounded-full font-semibold text-center block hover:bg-gray-200 transition-colors">
+                        Choose Basic
+                    </a>
+                </div>
+
+                <!-- Standard Plan -->
+                <div class="bg-gradient-to-br from-primary to-blue-600 rounded-3xl p-8 text-white relative transform scale-105 shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-accent text-white px-6 py-2 rounded-full text-sm font-semibold">Most Popular</span>
+                    </div>
+                    
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold mb-4">Standard</h3>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold" id="standard-price">₹12,000</span>
+                            <span class="text-blue-100">/month</span>
+                        </div>
+                        <p class="text-blue-100">Health monitoring + companionship</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">Everything in Basic</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">Daily Companionship</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">Meal Preparation</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">Light Housekeeping</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">Transportation</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-accent"></i>
+                            <span class="text-blue-100">24/7 Support</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="w-full bg-white text-primary py-4 rounded-full font-semibold text-center block hover:bg-gray-100 transition-colors">
+                        Choose Standard
+                    </a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="bg-white border-2 border-gray-200 rounded-3xl p-8 hover:shadow-xl transition-all duration-300">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-dark mb-4">Premium</h3>
+                        <div class="mb-4">
+                            <span class="text-5xl font-bold text-dark" id="premium-price">₹30,000</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                        <p class="text-gray-600">Complete 24/7 nursing care</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Everything in Standard</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">24/7 Nursing Care</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Medical Monitoring</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Emergency Response</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Personal Care</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check text-secondary"></i>
+                            <span class="text-gray-600">Doctor Coordination</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="w-full bg-gray-100 text-gray-900 py-4 rounded-full font-semibold text-center block hover:bg-gray-200 transition-colors">
+                        Choose Premium
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">Additional Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Add these services to any plan for comprehensive care coverage.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl p-6 text-center hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-ambulance text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Emergency Care</h3>
+                    <div class="text-2xl font-bold text-primary mb-2" id="emergency-price">₹2,000</div>
+                    <p class="text-sm text-gray-600">Immediate medical response for urgent situations</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 text-center hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-md text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Specialist Consultation</h3>
+                    <div class="text-2xl font-bold text-primary mb-2" id="specialist-price">₹1,500</div>
+                    <p class="text-sm text-gray-600">Consultation with specialized doctors</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 text-center hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-pills text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Medication Management</h3>
+                    <div class="text-2xl font-bold text-primary mb-2" id="medication-price">₹500</div>
+                    <p class="text-sm text-gray-600">Organized medication schedules and reminders</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 text-center hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Physical Therapy</h3>
+                    <div class="text-2xl font-bold text-primary mb-2" id="therapy-price">₹800</div>
+                    <p class="text-sm text-gray-600">Rehabilitation and mobility improvement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/img2.jpeg'); opacity: 0.25;"></div>
+            <div class="absolute inset-0 bg-white/80"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">Frequently Asked Questions</h2>
+                <p class="text-xl text-gray-600">Here to provide clarity and comfort as you learn more about our services.</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-dark">Can I change my plan anytime?</span>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-600 hidden">
+                        <p>Yes, you can upgrade or downgrade your plan at any time. Changes will be reflected in your next billing cycle.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-dark">Are there any hidden charges?</span>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-600 hidden">
+                        <p>No, our pricing is completely transparent. The only additional charges are for services not included in your plan.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-dark">Do you offer discounts for long-term commitments?</span>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-600 hidden">
+                        <p>Yes, we offer 10% discount for 6-month commitments and 15% discount for annual subscriptions.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-dark">What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down text-gray-400"></i>
+                    </button>
+                    <div class="px-6 pb-4 text-gray-600 hidden">
+                        <p>We accept all major credit cards, UPI, net banking, and international payment methods for NRIs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-4">Ready to Get Started?</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                Choose your plan today and give your loved ones the care they deserve.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all transform hover:scale-105">
+                    Get Started
+                </a>
+                <a href="services.html" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-primary transition-all">
+                    View Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold">Care Bridge</h3>
+                    <p class="text-gray-400 leading-relaxed">Because Distance Shouldn't Mean Disconnection.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-accent transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors duration-300">About</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition-colors duration-300">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Medical Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Caretaking</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Companionship</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Emergency Care</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope"></i>
+                            <span>care@carebridge.in</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 XXXXX XXXXX</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kerala, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">&copy; 2025 Care Bridge. All rights reserved.</p>
+                <div class="flex space-x-8 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Currency toggle functionality
+        const inrToggle = document.getElementById('inr-toggle');
+        const usdToggle = document.getElementById('usd-toggle');
+        
+        const prices = {
+            inr: {
+                basic: '₹3,000',
+                standard: '₹12,000',
+                premium: '₹30,000',
+                emergency: '₹2,000',
+                specialist: '₹1,500',
+                medication: '₹500',
+                therapy: '₹800'
+            },
+            usd: {
+                basic: '$40',
+                standard: '$150',
+                premium: '$375',
+                emergency: '$25',
+                specialist: '$20',
+                medication: '$7',
+                therapy: '$10'
+            }
+        };
+
+        inrToggle.addEventListener('click', function() {
+            inrToggle.classList.add('bg-primary', 'text-white');
+            inrToggle.classList.remove('text-gray-600');
+            usdToggle.classList.remove('bg-primary', 'text-white');
+            usdToggle.classList.add('text-gray-600');
+            
+            // Update prices
+            document.getElementById('basic-price').textContent = prices.inr.basic;
+            document.getElementById('standard-price').textContent = prices.inr.standard;
+            document.getElementById('premium-price').textContent = prices.inr.premium;
+            document.getElementById('emergency-price').textContent = prices.inr.emergency;
+            document.getElementById('specialist-price').textContent = prices.inr.specialist;
+            document.getElementById('medication-price').textContent = prices.inr.medication;
+            document.getElementById('therapy-price').textContent = prices.inr.therapy;
+        });
+
+        usdToggle.addEventListener('click', function() {
+            usdToggle.classList.add('bg-primary', 'text-white');
+            usdToggle.classList.remove('text-gray-600');
+            inrToggle.classList.remove('bg-primary', 'text-white');
+            inrToggle.classList.add('text-gray-600');
+            
+            // Update prices
+            document.getElementById('basic-price').textContent = prices.usd.basic;
+            document.getElementById('standard-price').textContent = prices.usd.standard;
+            document.getElementById('premium-price').textContent = prices.usd.premium;
+            document.getElementById('emergency-price').textContent = prices.usd.emergency;
+            document.getElementById('specialist-price').textContent = prices.usd.specialist;
+            document.getElementById('medication-price').textContent = prices.usd.medication;
+            document.getElementById('therapy-price').textContent = prices.usd.therapy;
+        });
+
+        // FAQ functionality
+        document.querySelectorAll('.border button').forEach(button => {
+            button.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.border button').forEach(otherButton => {
+                    if (otherButton !== this) {
+                        otherButton.nextElementSibling.classList.add('hidden');
+                        otherButton.querySelector('i').classList.remove('rotate-180');
+                    }
+                });
+                
+                // Toggle current FAQ
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/98');
+            } else {
+                nav.classList.remove('bg-white/98');
+            }
+        });
+    </script>
+</body>
+</html>
